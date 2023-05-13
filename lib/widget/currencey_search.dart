@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 
-class SearchBar extends StatefulWidget {
+class CurrenceySearch extends StatefulWidget {
   final String text;
   final String hintText;
   final ValueChanged<String> onTextChanged;
 
-  const SearchBar({
+  const CurrenceySearch({
     super.key,
     required this.text,
     this.hintText = 'Search',
@@ -13,10 +13,10 @@ class SearchBar extends StatefulWidget {
   });
 
   @override
-  State<SearchBar> createState() => _SearchBarState();
+  State<CurrenceySearch> createState() => _CurrenceySearchState();
 }
 
-class _SearchBarState extends State<SearchBar> {
+class _CurrenceySearchState extends State<CurrenceySearch> {
   final controller = TextEditingController();
 
   @override

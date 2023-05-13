@@ -1,7 +1,7 @@
 import 'package:currency_rates/model/currency.dart';
 import 'package:currency_rates/provider/currency_provider.dart';
 import 'package:currency_rates/widget/currency_listtile.dart';
-import 'package:currency_rates/widget/search_bar.dart';
+import 'package:currency_rates/widget/currencey_search.dart';
 import 'package:flutter/material.dart';
 
 class CurrencyPage extends StatefulWidget {
@@ -62,7 +62,7 @@ class _CurrencyPageState extends State<CurrencyPage> {
           ],
           bottom: PreferredSize(
             preferredSize: const Size.fromHeight(60),
-            child: SearchBar(
+            child: CurrenceySearch(
               text: searchText,
               onTextChanged: (text) => setState(() => searchText = text),
             ),

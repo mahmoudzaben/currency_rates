@@ -39,7 +39,7 @@ dependencies:
   # Draw SVG files using Flutter.
   flutter_svg: ^2.0.4
 
-  http: ^0.13.5
+  http: ^1.0.0
   # The following used for formating date by using DateFormat method
   intl: ^0.18.0
   
